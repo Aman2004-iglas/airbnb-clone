@@ -1,0 +1,121 @@
+<% layout("layouts/boilerplate.ejs") -%>
+
+        <div class="row">
+        <div class="col-8 offset-2">
+           
+
+    <h2>Edit Your Listing</h2>
+    <form action="/listings/<%= listing._id %>?_method=PUT" method="post"  class="needs-validation" novalidate enctype="multipart/form-data">
+
+
+<div class="mb-3">
+        <label for="title" class="form-label">Title</label>
+        <input id="title" type="text" name="listing[title]" value="<%= listing.title %>" placeholder="title" class="form-control" required>
+
+         <div class="valid-feedback">
+      Looks good!
+    </div>
+     <div class="invalid-feedback">
+       please enter valid Title!
+    </div>
+    
+</div>
+
+        <!-- <input type="text" name="listing[title]" placeholder="title" value="<%= listing.title %>"><br><br> -->
+
+
+<div class="mb-3">
+        <label for="description" class="form-label">Description</label>
+        <input id="description" type="text" name="listing[description]" placeholder="title" value="<%= listing.description %>" class="form-control" required>
+ 
+  <div class="valid-feedback">
+      Looks good!
+    </div>
+     <div class="invalid-feedback">
+       please enter valid Description!
+    </div>
+</div>
+
+        <!-- <input type="text" name="listing[description]" placeholder="description" value="<%= listing.description %>"><br><br> -->
+
+
+<!-- <div class="mb-3">
+        Original Image: <br>
+       <img src="<%= listing.image.url %>" alt="<%= listing.title %>" width="400px" height="250px">
+</div> --> 
+<!-- ^ it is high quality image -->
+
+
+<div class="mb-3">
+        Original Image: <br>
+       <img src="<%= originalImageUrl %>" alt="<%= listing.title %>" width="400px" height="250px">
+</div>
+
+
+
+
+<div class="mb-3">
+        <label for="img" class="form-label">Upload New Image Link</label>
+        <input id="img" type="file" name="listing[image]"   class="form-control"  >
+
+</div>
+
+        <!-- <input type="text" name="listing[image]" placeholder="image" value="<%= listing.image %>"><br><br> -->
+
+
+<div class="row">
+
+        
+<div class="mb-3 col-md-4">
+        <label for="price" class="form-label">Price</label>
+        <input id="price" type="price" name="listing[price]" placeholder="price per night" value="<%= listing.price %>" class="form-control" required>
+
+  <div class="valid-feedback">
+      Looks good!
+    </div>
+     <div class="invalid-feedback">
+       please enter valid Price!
+    </div>
+</div>
+
+
+<div class="mb-3 col-md-8">
+        <label for="country" class="form-label">Country</label>
+        <input id="country" type="text" name="listing[country]" placeholder="country" value="<%= listing.country %>" class="form-control" required>
+
+  <div class="valid-feedback">
+      Looks good!
+    </div>
+     <div class="invalid-feedback">
+       please enter valid Country!
+    </div>
+</div>
+
+</div>
+
+
+        <!-- <input type="number" name="listing[price]" placeholder="price" value="<%= listing.price %>"><br><br> -->
+
+ 
+<div class="mb-3">
+        <label for="location" class="form-label">Location</label>
+        <input id="location" type="text" name="listing[location]" placeholder="Location" value="<%= listing.location %>" class="form-control" required>
+
+  <div class="valid-feedback">
+      Looks good!
+    </div>
+     <div class="invalid-feedback">
+       please enter valid Location!
+    </div>
+</div>
+
+        <!-- <input type="text" name="listing[location]" placeholder="location" value="<%= listing.location %>"><br><br> -->
+
+
+
+
+        <!-- <input type="text" name="listing[country]" placeholder="country" value="<%= listing.country %>"><br><br> -->
+        <button type="submit" class="btn btn-dark edit-btn mt-3">submit</button>
+    </form>
+    </div>
+    </div>

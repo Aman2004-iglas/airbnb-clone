@@ -1,0 +1,137 @@
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Plus Jakarta Sans', sans-serif !important;
+      /* font-family: "Plus Jakarta Sans", sans-serif; */
+      font-family: "Playwrite AU QLD", sans-serif;
+      
+      /* to put the footer at the bottom */
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+ /* background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1566073771259-6a8506099945?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&h=900&q=80') no-repeat center center/cover; */
+background: radial-gradient(circle at top left, rgba(120, 0, 255, 0.3), transparent 40%),
+            radial-gradient(circle at bottom right, rgba(0, 200, 255, 0.25), transparent 40%),
+            linear-gradient(135deg, #0d0d0d, #000000);
+background-attachment: fixed;
+}
+
+.container{
+    flex: 1;
+}
+
+.navbar{
+    height: 4rem;
+   background: radial-gradient(circle at top left, rgba(255, 183, 77, 0.3), transparent 40%),
+              radial-gradient(circle at bottom right, rgba(77, 208, 225, 0.25), transparent 40%),
+              linear-gradient(135deg, #476449, #917474);
+    /* background-color: #574242; */
+    color: #fff;
+}
+
+.navbar-nav a{ 
+    color: #fff;
+}
+
+.f-info-links a {
+    text-decoration: none;
+    color: #222222;
+
+}
+
+.f-info-links a:hover {
+    text-decoration: underline;
+    color: rgb(192, 52, 52);
+    text-shadow: 1px 1px #222222 ;
+}
+
+.f-info{
+    text-align: center;
+    display: flex;
+    height: 8rem;
+    background-color: gray;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: space-evenly;
+
+    
+}
+
+.f-info-links {
+    width: 100%;
+}
+
+.f-info-socials {
+    width: 100%;
+    font-size: 1.3rem;
+}
+
+/* cards (index page) */
+
+.card {
+    border: none !important;
+    margin-bottom: 2rem;
+    
+}
+
+.card-img-top {
+   border-radius: .5rem .5rem 0rem 0rem !important;
+    object-fit: cover !important;
+    width: 100% !important;
+
+}
+
+.card-body {
+    padding: 0 !important;
+}
+.card-text p{
+    font-weight: 400;
+
+}
+
+.listing-link{
+    text-decoration: none;
+}
+
+.card-img-overlay{
+    opacity: 0;
+}
+.card-img-overlay:hover{
+    opacity: 0.2;
+    background-color: #fff;
+}
+
+/* Add Page */
+.add-btn_{
+    background-color: #574242;
+    color: #fff;
+    border: none !important;
+    padding: 0.5rem 1rem;
+    border-radius: 0.5rem;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out
+}
+
+/* Edit Page */
+.edit-btn{
+    background-color: #648a4a !important;
+    color: #fff;
+    border: none !important;
+    padding: 0.5rem 1rem;
+    border-radius: 0.5rem;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+    margin-bottom: 20px;
+}
+
+/* show page */
+.show-img{
+    object-fit: cover  !important;
+   height: 40vh;
+}
